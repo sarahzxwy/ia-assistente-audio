@@ -1,0 +1,9 @@
+python-dotenv
+transformers
+PySoundFile
+torchaudio
+soundfile
+pyaudio
+flask
+torch
+nltk
